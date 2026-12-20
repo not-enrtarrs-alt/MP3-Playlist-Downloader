@@ -26,6 +26,7 @@ Notes:
 - The executables are not code-signed, so Windows SmartScreen may show a warning. Choose **More info → Run anyway**.
 - Settings, the database and logs live in `%APPDATA%\MP3 Playlist Downloader` for both builds. Uninstalling or deleting the portable folder keeps them, along with your downloaded MP3s.
 - yt-dlp is bundled inside the build. If YouTube changes break downloads, update to a newer release.
+- YouTube downloads need a JavaScript runtime: install [Deno](https://deno.com/) (for example `winget install DenoLand.Deno`) so yt-dlp can solve YouTube's challenges. Without it, downloads fail with HTTP 403.
 
 ## Development quickstart
 

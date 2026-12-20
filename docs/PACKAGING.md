@@ -32,7 +32,7 @@ Release assets use stable names so the README can describe them:
 From PowerShell in the repository root, with the [GitHub CLI](https://cli.github.com/) signed in (`gh auth login`):
 
 ```powershell
-$v = '0.1.0'
+$v = '0.1.1'
 Compress-Archive -Path 'dist\MP3 Playlist Downloader' -DestinationPath "dist\MP3-Playlist-Downloader-$v-windows-portable.zip"
 gh release create "v$v" "dist\installer\MP3-Playlist-Downloader-Setup-$v.exe" "dist\MP3-Playlist-Downloader-$v-windows-portable.zip" --title "v$v" --generate-notes
 ```

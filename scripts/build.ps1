@@ -36,8 +36,8 @@ try {
         '-m', 'PyInstaller', '--onedir', '--windowed',
         '--name', $appName, '--paths', (Join-Path $root 'src'),
         '--distpath', $distRoot, '--workpath', (Join-Path $workRoot 'work'), '--specpath', $workRoot,
-        '--collect-data', 'PySide6', '--collect-all', 'yt_dlp',
-        '--copy-metadata', 'PySide6', '--copy-metadata', 'yt-dlp'
+        '--collect-data', 'PySide6', '--collect-all', 'yt_dlp', '--collect-all', 'yt_dlp_ejs',
+        '--copy-metadata', 'PySide6', '--copy-metadata', 'yt-dlp', '--copy-metadata', 'yt-dlp-ejs'
     )
     $icon = Join-Path $root 'assets\app.ico'
     if (Test-Path -LiteralPath $icon -PathType Leaf) { $arguments += @('--icon', $icon) }

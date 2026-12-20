@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 @pytest.mark.skipif(os.name != "nt", reason="PowerShell launcher targets Windows")
 def test_dev_launcher_reports_version():
     result = subprocess.run(["powershell", "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", str(ROOT / "scripts" / "dev_run.ps1"), "version"], capture_output=True, text=True, timeout=30)
-    assert result.returncode == 0 and result.stdout.strip() == "0.1.0"
+    assert result.returncode == 0 and result.stdout.strip() == "0.1.1"
 
 
 @pytest.mark.skipif(os.name != "nt", reason="PowerShell launcher targets Windows")
